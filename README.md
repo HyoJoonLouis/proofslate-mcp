@@ -30,12 +30,16 @@ Give coding agents (Cursor, Claude Code, Antigravity, Windsurf) and automation w
 ```
 
 ## Option 2: Zero-Dependency Local Python Stdio MCP (Supports `http://localhost`)
+Clone this repository once, then point your MCP client to `server.py`:
+```bash
+git clone https://github.com/HyoJoonLouis/proofslate-mcp.git
+```
 ```json
 {
   "mcpServers": {
     "proofslate-local": {
       "command": "python",
-      "args": ["C:/Users/hyojoon/.gemini/antigravity/scratch/proofslate-mcp/server.py"]
+      "args": ["/path/to/proofslate-mcp/server.py"]
     }
   }
 }
