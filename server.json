@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "dev.pages.proofslate/proofslate-mcp",
+  "description": "Web QA, SEO, WCAG accessibility, security header, broken-link, and staging-leak audit MCP server for AI coding agents.",
+  "version": "1.0.0",
+  "websiteUrl": "https://proofslate.pages.dev/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://proofslate-mcp.monami000821.workers.dev/mcp",
+      "headers": [
+        {
+          "name": "X-ProofSlate-Key",
+          "description": "Optional Polar PS-XXXX Pro license key for extended link and multi-page crawl limits.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
